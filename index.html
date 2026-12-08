@@ -43,7 +43,6 @@
         <nav class="nav" id="nav" aria-label="Hauptnavigation">
             <a href="#anders">Besonderheiten</a>
             <a href="#funktionen">Funktionen</a>
-            <a href="#jira">Jira-Umzug</a>
             <a href="#barrierefreiheit">Barrierefreiheit</a>
             <a href="#installation">Installation</a>
             <a href="#angebote">Support</a>
@@ -72,7 +71,7 @@
                 <p class="lead">OpenTiggle ist der freie Issue-Tracker für Teams, die planen wollen, statt Lizenzen zu zählen. Kanban, Sprints, eigene Workflows und eine offene REST-API, auf Deinem eigenen Server, mit Deinen Daten. Und drei Dinge, die andere Tracker nicht können.</p>
                 <div class="hero-actions">
                     <a class="btn btn-primary" href="#anders">Was OpenTiggle anders macht</a>
-                    <a class="btn btn-ghost" href="#jira">Von Jira umziehen</a>
+                    <a class="btn btn-ghost" href="#kontakt"><span aria-hidden="true">✉️</span> Kontakt aufnehmen</a>
                 </div>
                 <ul class="hero-facts">
                     <li>Mehrere Bearbeitende pro Ticket</li>
@@ -197,35 +196,17 @@
                     <h3>Dein Name drauf</h3>
                     <p>Der Produktname in Kopfzeile, E-Mails und API ist frei einstellbar. So wird OpenTiggle zu <em>Eurem</em> Tracker.</p>
                 </article>
+                <article class="feature wide">
+                    <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 12h13"/><path d="M13 6l6 6-6 6"/><rect x="2" y="4" width="6" height="16" rx="1.5"/></svg></div>
+                    <h3>Jira-Migration eingebaut</h3>
+                    <p>Projekte aus Jira Cloud und Jira Server / Data Center übernehmen, mit denselben Ticket-Nummern, samt Kommentaren, Anhängen, Labels, Story Points und Verknüpfungen. Eine Vorschau zeigt vorher, was übernommen wird und wo Zuordnungen fehlen; die eigentliche Migration läuft als Hintergrund-Job.</p>
+                </article>
             </div>
-        </div>
-    </section>
-
-    <!-- ================= JIRA ================= -->
-    <section class="section-alt" id="jira">
-        <div class="wrap split">
-            <div>
-                <span class="kicker">Jira-Migration</span>
-                <h2>Raus aus Jira, ohne ein Ticket zu verlieren.</h2>
-                <p>OpenTiggle übernimmt Deine Projekte aus <strong>Jira Cloud</strong> und <strong>Jira Server / Data Center</strong>. Die Ticket-Nummern bleiben gleich, damit Links in Commits, Wikis und Mails weiter stimmen.</p>
-                <ul class="checks">
-                    <li>Zusammenfassung und Beschreibung, umgewandelt in Markdown</li>
-                    <li>Kommentare mit Original-Autor und Zeitpunkt, auch eingeschränkte</li>
-                    <li>Anhänge, Labels, Story Points und Verknüpfungen</li>
-                    <li>Typen, Status und Prioritäten automatisch zugeordnet oder per Mapping</li>
-                    <li>Abgebrochen? Einfach neu starten, schon übernommene Tickets werden übersprungen</li>
-                </ul>
-            </div>
-            <ol class="steps">
-                <li><div><h3>Probelauf</h3><p>Ein Dry Run liest nur aus Jira und zeigt Dir vorher, was übernommen wird und wo es hakt.</p></div></li>
-                <li><div><h3>Zuordnung verfeinern</h3><p>Für die gemeldeten Lücken trägst Du Zuordnungen für Typen, Status oder Nutzer ein.</p></div></li>
-                <li><div><h3>Umziehen</h3><p>Die echte Migration läuft als Hintergrund-Job, auch bei tausenden Tickets mit Anhängen.</p></div></li>
-            </ol>
         </div>
     </section>
 
     <!-- ================= ACCESSIBILITY ================= -->
-    <section id="barrierefreiheit">
+    <section class="section-alt" id="barrierefreiheit">
         <div class="wrap split reverse">
             <div>
                 <span class="kicker">Barrierefreiheit</span>
@@ -255,7 +236,7 @@
     </section>
 
     <!-- ================= COMPARISON ================= -->
-    <section class="section-alt" id="vergleich">
+    <section id="vergleich">
         <div class="wrap">
             <div class="section-head center">
                 <span class="kicker">Vergleich</span>
@@ -290,7 +271,7 @@
                 <p>OpenTiggle läuft als Docker-Komposition aus Anwendung, PostgreSQL und OpenFGA. Ein Demo-Projekt mit Sprints und Beispiel-Tickets lässt sich per Schalter anlegen, damit Du sofort etwas zum Ausprobieren hast.</p>
                 <p>Der Quellcode wird in Kürze veröffentlicht. Die ausführliche Anleitung mit Einrichtung der Berechtigungen kommt dann mit dem README dazu.</p>
                 <div class="hero-actions">
-                    <span class="btn btn-accent soon" aria-disabled="true">Quellcode folgt in Kürze</span>
+                    <p class="soon">Quellcode folgt in Kürze</p>
                 </div>
             </div>
             <pre class="code" aria-label="Installationsbefehle"><code><span class="c"># Quellcode holen und bauen</span>
@@ -326,7 +307,7 @@
                         <li>Beliebig viele Nutzer und Projekte</li>
                         <li>Austausch über GitHub-Issues</li>
                     </ul>
-                    <span class="btn btn-accent soon" aria-disabled="true">Download folgt in Kürze</span>
+                    <p class="soon">Download folgt in Kürze</p>
                 </article>
                 <article class="plan">
                     <h3>Einführung &amp; Migration</h3>
@@ -336,7 +317,7 @@
                         <li>Anleitung im README</li>
                         <li>Fragen über GitHub-Issues</li>
                     </ul>
-                    <span class="btn btn-accent soon" aria-disabled="true">Anleitung folgt in Kürze</span>
+                    <p class="soon">Anleitung folgt in Kürze</p>
                 </article>
             </div>
         </div>
@@ -379,15 +360,16 @@
     </section>
 
     <!-- ================= CTA ================= -->
-    <section class="cta">
+    <section class="cta" id="kontakt">
         <div class="wrap">
             <span class="logo-mark" aria-hidden="true"></span>
             <h2>Bereit für einen Tracker, der Dir gehört?</h2>
             <p>Quellcode und Demo folgen in Kürze. Fragen und Anregungen sind jederzeit willkommen.</p>
             <div class="hero-actions">
-                <a class="btn btn-primary" href="mailto:kontakt@opentiggle.org">Kontakt aufnehmen</a>
+                <a class="btn btn-primary btn-big" href="mailto:kontakt@opentiggle.org?subject=OpenTiggle" data-copy="kontakt@opentiggle.org"><span aria-hidden="true">✉️</span> Kontakt aufnehmen</a>
             </div>
             <p class="cta-mail">Oder direkt per E-Mail an <a href="mailto:kontakt@opentiggle.org">kontakt@opentiggle.org</a></p>
+            <p class="cta-note" role="status" aria-live="polite"></p>
         </div>
     </section>
 </main>
