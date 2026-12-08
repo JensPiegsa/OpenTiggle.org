@@ -1,3 +1,23 @@
+// Language: visitors whose browser is not set to German are sent to the English page once,
+// unless they have chosen a language with the switch; that choice is remembered.
+(function () {
+    var current = document.documentElement.lang;
+    var stored = null;
+    try { stored = localStorage.getItem("language"); } catch (error) { stored = null; }
+    var links = document.querySelectorAll(".lang a[hreflang]");
+    Array.prototype.forEach.call(links, function (link) {
+        link.addEventListener("click", function () {
+            try { localStorage.setItem("language", link.getAttribute("hreflang")); } catch (error) { /* storage unavailable */ }
+        });
+    });
+    if (current !== "de" || stored !== null || navigator.webdriver) return;
+    var browser = (navigator.language || "").toLowerCase();
+    if (browser && browser.indexOf("de") !== 0) {
+        var english = document.querySelector('.lang a[hreflang="en"]');
+        if (english) location.replace(english.getAttribute("href"));
+    }
+})();
+
 // Contact button: the mail link opens the mail program; in addition the address is copied to the
 // clipboard and confirmed on the page, so the click has a visible effect even without a mail program.
 (function () {
@@ -12,10 +32,11 @@
     Array.prototype.forEach.call(buttons, function (button) {
         button.addEventListener("click", function () {
             var address = button.getAttribute("data-copy");
-            var fallback = "E-Mail an " + address;
+            var copied = (button.getAttribute("data-copied-text") || "%s").replace("%s", address);
+            var fallback = (button.getAttribute("data-fallback-text") || "%s").replace("%s", address);
             if (navigator.clipboard && navigator.clipboard.writeText) {
                 navigator.clipboard.writeText(address).then(function () {
-                    show("Adresse kopiert: " + address + ". Falls sich kein Mailprogramm öffnet, einfach in eine neue E-Mail einfügen.");
+                    show(copied);
                 }, function () {
                     show(fallback);
                 });
