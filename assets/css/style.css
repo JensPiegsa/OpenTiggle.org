@@ -148,6 +148,11 @@ p { margin: 0 0 1em; }
 .btn-accent { background: var(--accent); color: var(--on-accent); }
 .btn-accent:hover { background: var(--accent-hover); color: var(--on-accent); }
 .nav .btn-primary { color: #16191d; padding: 0.55rem 1.1rem; }
+.btn.soon { background: var(--surface-2); color: var(--muted); cursor: default; }
+.btn.soon:hover { transform: none; }
+.features.usp .feature { border-color: var(--accent); border-width: 2px; }
+.cta-mail { font-size: 1rem; margin-top: 0.25rem; }
+.cta-mail a { color: var(--hero-text); font-weight: 600; }
 .nav .btn-primary:hover { color: #16191d; background: #ffe08a; }
 
 /* ---------- hero ---------- */
