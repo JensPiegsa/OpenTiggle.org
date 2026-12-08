@@ -250,12 +250,12 @@
                     <tr><th scope="col"></th><th scope="col" class="col-us">OpenTiggle</th><th scope="col">Typische Ticketsysteme</th></tr>
                     </thead>
                     <tbody>
-                    <tr><th scope="row">Kosten</th><td class="yes col-us">0 € Lizenz, beliebig viele Nutzer</td><td class="no">Monatlich pro Nutzer</td></tr>
-                    <tr><th scope="row">Wo liegen die Daten?</th><td class="yes col-us">Auf Deinem Server, z. B. in Deutschland</td><td class="no">In der Cloud des Anbieters</td></tr>
-                    <tr><th scope="row">Quellcode</th><td class="yes col-us">Offen, prüfbar, erweiterbar</td><td class="no">Geschlossen</td></tr>
-                    <tr><th scope="row">Eigener Produktname</th><td class="yes col-us">Ja, per Einstellung</td><td class="no">Meist nicht</td></tr>
-                    <tr><th scope="row">Ausstieg</th><td class="yes col-us">PostgreSQL-Datenbank und offene API, jederzeit</td><td class="no">Export nach den Regeln des Anbieters</td></tr>
-                    <tr><th scope="row">Einrichtung</th><td class="col-us">Docker-Compose auf eigenem Server</td><td>Sofort im Browser</td></tr>
+                    <tr><th scope="row">Kosten</th><td class="yes col-us" data-label="OpenTiggle">0 € Lizenz, beliebig viele Nutzer</td><td class="no" data-label="Typische Ticketsysteme">Monatlich pro Nutzer</td></tr>
+                    <tr><th scope="row">Wo liegen die Daten?</th><td class="yes col-us" data-label="OpenTiggle">Auf Deinem Server, z. B. in Deutschland</td><td class="no" data-label="Typische Ticketsysteme">In der Cloud des Anbieters</td></tr>
+                    <tr><th scope="row">Quellcode</th><td class="yes col-us" data-label="OpenTiggle">Offen, prüfbar, erweiterbar</td><td class="no" data-label="Typische Ticketsysteme">Geschlossen</td></tr>
+                    <tr><th scope="row">Eigener Produktname</th><td class="yes col-us" data-label="OpenTiggle">Ja, per Einstellung</td><td class="no" data-label="Typische Ticketsysteme">Meist nicht</td></tr>
+                    <tr><th scope="row">Ausstieg</th><td class="yes col-us" data-label="OpenTiggle">PostgreSQL-Datenbank und offene API, jederzeit</td><td class="no" data-label="Typische Ticketsysteme">Export nach den Regeln des Anbieters</td></tr>
+                    <tr><th scope="row">Einrichtung</th><td class="col-us" data-label="OpenTiggle">Docker-Compose auf eigenem Server</td><td data-label="Typische Ticketsysteme">Sofort im Browser</td></tr>
                     </tbody>
                 </table>
             </div>
@@ -274,18 +274,7 @@
                     <p class="soon">Quellcode folgt in Kürze</p>
                 </div>
             </div>
-            <pre class="code" aria-label="Installationsbefehle"><code><span class="c"># Quellcode holen und bauen</span>
-<span class="p">$ </span>git clone https://github.com/JensPiegsa/OpenTiggle.git
-<span class="p">$ </span>cd OpenTiggle && mvn package
-<span class="p">$ </span>cp target/OpenTiggle.war docker/
-
-<span class="c"># Berechtigungen einrichten, dann alles starten</span>
-<span class="p">$ </span>cd docker && docker compose up -d openfga
-<span class="p">$ </span>bash fga-bootstrap.sh
-<span class="p">$ </span>docker compose up -d
-
-<span class="c"># Demo-Projekt gewünscht?</span>
-<span class="s">DEMOPROJECT_ENABLED=true</span>  <span class="c"># in opentiggle.env</span></code></pre>
+            <pre class="code" aria-label="Installationsbefehle"><code><span class="line"><span class="c"># Quellcode holen und bauen</span></span><span class="line"><span class="p">$ </span>git clone https://github.com/JensPiegsa/OpenTiggle.git</span><span class="line"><span class="p">$ </span>cd OpenTiggle && mvn package</span><span class="line"><span class="p">$ </span>cp target/OpenTiggle.war docker/</span><span class="line"> </span><span class="line"><span class="c"># Berechtigungen einrichten, dann alles starten</span></span><span class="line"><span class="p">$ </span>cd docker && docker compose up -d openfga</span><span class="line"><span class="p">$ </span>bash fga-bootstrap.sh</span><span class="line"><span class="p">$ </span>docker compose up -d</span><span class="line"> </span><span class="line"><span class="c"># Demo-Projekt gewünscht?</span></span><span class="line"><span class="s">DEMOPROJECT_ENABLED=true</span>  <span class="c"># in opentiggle.env</span></span></code></pre>
         </div>
     </section>
 
